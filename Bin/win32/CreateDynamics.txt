@@ -1,0 +1,8 @@
+Body(deer_bound.obj) has 603 weighted vertices.
+Computing best fit ABB for deer_bound.obj
+Computing best fit HULL for deer_bound.obj
+Dynamics Creation complete: 'deer_bound.xml'
+Body(deer_bound.obj) has 603 weighted vertices.
+Computing best fit ABB for deer_bound.obj
+Computing best fit HULL for deer_bound.obj
+Dynamics Creation complete: 'deer_bound.xml'

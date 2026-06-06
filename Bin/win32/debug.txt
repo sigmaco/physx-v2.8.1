@@ -1,0 +1,930 @@
+###################################################
+#### RagDoll rules exported for debugging purposes.
+###################################################
+
+###################################################################
+#### BodyRules(default) exported for debugging purposes.
+###################################################################
+
+RuleBegin "default"
+
+ignore                 = false
+collapse               = false
+collisiononly          = false
+staticmesh             = false
+cloth                  = false
+softbody               = false
+compound               = true
+gravity                = true
+generate_constraints   = false
+decompositiondepth     = 1
+concavethreshold       = 1
+mergethreshold         = 10
+maxvertices            = 24
+skinwidth              = 0
+density                = false
+collide                = true
+breakable_constraint   = false
+disable_concavity      = false
+disable_merge          = false
+box                    = false
+sphere                 = false
+convex                 = true
+capsule                = false
+shrinkratio            = 1
+boxperent              = 90
+sphereperent           = 80
+capsuleperent          = 69.400001526
+capsuleshrink          = 0.699999988
+obb                    = false
+joint                  = hinge
+localaxis              = 0 1 0
+localnormal            = 0 0 1
+drivespring            = 0
+drivedamping           = 0.300000012
+swing1limit            = 29.99936676
+swing1restitution      = 0
+swing1spring           = 0
+swing1damping          = 0
+swing2limit            = 29.99936676
+swing2restitution      = 0
+swing2spring           = 0
+swing2damping          = 0
+twistlowlimit          = -29.99936676
+twistlowrestitution    = 0
+twistlowspring         = 0
+twistlowdamping        = 0
+twisthighlimit         = 29.99936676
+twisthighrestitution   = 0
+twisthighspring        = 0
+twisthighdamping       = 0
+projection             = false
+projectiondistance     = 0.02
+projectionangle        = 4.999894619
+solvercount            = 16
+massdensity            = 1
+lineardamping          = 0
+angulardamping         = 0
+neighbordistance       = 4
+minverts               = 9
+minvolume              = 0.100000001
+cloth_metal            = false
+cloth_tesselate        = false
+cloth_tesselate_threshold = 0.100000001
+cloth_double_sided     = false
+cloth_pressure             = true
+cloth_static               = false
+cloth_disable_collision    = false
+cloth_gravity              = true
+cloth_bending              = false
+cloth_bending_ortho        = false
+cloth_damping              = false
+cloth_collision_twoway     = false
+cloth_triangle_collision   = false
+cloth_tearable             = false
+cloth_hardware             = false
+cloth_visualization        = true
+cloth_comdamping           = false
+cloth_attachment_twoway    = false
+cloth_attachment_tearable  = false
+cloth_thickness            = 0.01
+cloth_density              = 1
+cloth_bending_stiffness    = 1
+cloth_stretching_stiffness = 1
+cloth_damping_coefficient  = 0.5
+cloth_friction             = 0.5
+cloth_pressure_coefficient = 10
+cloth_tear_factor          = 1.5
+cloth_collision_response_coefficient = 0.200000003
+cloth_attachment_response_coefficient = 0.200000003
+cloth_solver_iterations     = 5
+cloth_external_acceleration = 0 0 0
+cloth_wakeup_counter        = 0.400000006
+cloth_sleep_linear_velocity = -1
+
+RuleEnd
+
+
+###################################################################
+#### BodyRules(*toe*) exported for debugging purposes.
+###################################################################
+
+RuleBegin "*toe*"
+
+ignore                 = false
+collapse               = false
+collisiononly          = false
+staticmesh             = false
+cloth                  = false
+softbody               = false
+compound               = true
+gravity                = true
+generate_constraints   = false
+decompositiondepth     = 1
+concavethreshold       = 1
+mergethreshold         = 10
+maxvertices            = 24
+skinwidth              = 0
+density                = false
+collide                = true
+breakable_constraint   = false
+disable_concavity      = false
+disable_merge          = false
+box                    = false
+sphere                 = false
+convex                 = true
+capsule                = false
+shrinkratio            = 1
+boxperent              = 90
+sphereperent           = 80
+capsuleperent          = 69.400001526
+capsuleshrink          = 0.699999988
+obb                    = false
+joint                  = hinge
+localaxis              = 0 1 0
+localnormal            = 0 0 1
+drivespring            = 0
+drivedamping           = 0.300000012
+swing1limit            = 29.99936676
+swing1restitution      = 0
+swing1spring           = 0
+swing1damping          = 0
+swing2limit            = 29.99936676
+swing2restitution      = 0
+swing2spring           = 0
+swing2damping          = 0
+twistlowlimit          = -29.99936676
+twistlowrestitution    = 0
+twistlowspring         = 0
+twistlowdamping        = 0
+twisthighlimit         = 29.99936676
+twisthighrestitution   = 0
+twisthighspring        = 0
+twisthighdamping       = 0
+projection             = false
+projectiondistance     = 0.02
+projectionangle        = 4.999894619
+solvercount            = 16
+massdensity            = 1
+lineardamping          = 0
+angulardamping         = 0
+neighbordistance       = 4
+minverts               = 9
+minvolume              = 0.100000001
+cloth_metal            = false
+cloth_tesselate        = false
+cloth_tesselate_threshold = 0.100000001
+cloth_double_sided     = false
+cloth_pressure             = true
+cloth_static               = false
+cloth_disable_collision    = false
+cloth_gravity              = true
+cloth_bending              = false
+cloth_bending_ortho        = false
+cloth_damping              = false
+cloth_collision_twoway     = false
+cloth_triangle_collision   = false
+cloth_tearable             = false
+cloth_hardware             = false
+cloth_visualization        = true
+cloth_comdamping           = false
+cloth_attachment_twoway    = false
+cloth_attachment_tearable  = false
+cloth_thickness            = 0.01
+cloth_density              = 1
+cloth_bending_stiffness    = 1
+cloth_stretching_stiffness = 1
+cloth_damping_coefficient  = 0.5
+cloth_friction             = 0.5
+cloth_pressure_coefficient = 10
+cloth_tear_factor          = 1.5
+cloth_collision_response_coefficient = 0.200000003
+cloth_attachment_response_coefficient = 0.200000003
+cloth_solver_iterations     = 5
+cloth_external_acceleration = 0 0 0
+cloth_wakeup_counter        = 0.400000006
+cloth_sleep_linear_velocity = -1
+
+RuleEnd
+
+
+###################################################################
+#### BodyRules(*toe*) exported for debugging purposes.
+###################################################################
+
+RuleBegin "*toe*"
+
+ignore                 = false
+collapse               = true
+collisiononly          = false
+staticmesh             = false
+cloth                  = false
+softbody               = false
+compound               = true
+gravity                = true
+generate_constraints   = false
+decompositiondepth     = 1
+concavethreshold       = 1
+mergethreshold         = 10
+maxvertices            = 24
+skinwidth              = 0
+density                = false
+collide                = true
+breakable_constraint   = false
+disable_concavity      = false
+disable_merge          = false
+box                    = false
+sphere                 = false
+convex                 = true
+capsule                = false
+shrinkratio            = 1
+boxperent              = 90
+sphereperent           = 80
+capsuleperent          = 69.400001526
+capsuleshrink          = 0.699999988
+obb                    = false
+joint                  = hinge
+localaxis              = 0 1 0
+localnormal            = 0 0 1
+drivespring            = 0
+drivedamping           = 0.300000012
+swing1limit            = 29.99936676
+swing1restitution      = 0
+swing1spring           = 0
+swing1damping          = 0
+swing2limit            = 29.99936676
+swing2restitution      = 0
+swing2spring           = 0
+swing2damping          = 0
+twistlowlimit          = -29.99936676
+twistlowrestitution    = 0
+twistlowspring         = 0
+twistlowdamping        = 0
+twisthighlimit         = 29.99936676
+twisthighrestitution   = 0
+twisthighspring        = 0
+twisthighdamping       = 0
+projection             = false
+projectiondistance     = 0.02
+projectionangle        = 4.999894619
+solvercount            = 16
+massdensity            = 1
+lineardamping          = 0
+angulardamping         = 0
+neighbordistance       = 4
+minverts               = 9
+minvolume              = 0.100000001
+cloth_metal            = false
+cloth_tesselate        = false
+cloth_tesselate_threshold = 0.100000001
+cloth_double_sided     = false
+cloth_pressure             = true
+cloth_static               = false
+cloth_disable_collision    = false
+cloth_gravity              = true
+cloth_bending              = false
+cloth_bending_ortho        = false
+cloth_damping              = false
+cloth_collision_twoway     = false
+cloth_triangle_collision   = false
+cloth_tearable             = false
+cloth_hardware             = false
+cloth_visualization        = true
+cloth_comdamping           = false
+cloth_attachment_twoway    = false
+cloth_attachment_tearable  = false
+cloth_thickness            = 0.01
+cloth_density              = 1
+cloth_bending_stiffness    = 1
+cloth_stretching_stiffness = 1
+cloth_damping_coefficient  = 0.5
+cloth_friction             = 0.5
+cloth_pressure_coefficient = 10
+cloth_tear_factor          = 1.5
+cloth_collision_response_coefficient = 0.200000003
+cloth_attachment_response_coefficient = 0.200000003
+cloth_solver_iterations     = 5
+cloth_external_acceleration = 0 0 0
+cloth_wakeup_counter        = 0.400000006
+cloth_sleep_linear_velocity = -1
+
+RuleEnd
+
+
+###################################################################
+#### BodyRules(*finger*) exported for debugging purposes.
+###################################################################
+
+RuleBegin "*finger*"
+
+ignore                 = false
+collapse               = false
+collisiononly          = false
+staticmesh             = false
+cloth                  = false
+softbody               = false
+compound               = true
+gravity                = true
+generate_constraints   = false
+decompositiondepth     = 1
+concavethreshold       = 1
+mergethreshold         = 10
+maxvertices            = 24
+skinwidth              = 0
+density                = false
+collide                = true
+breakable_constraint   = false
+disable_concavity      = false
+disable_merge          = false
+box                    = false
+sphere                 = false
+convex                 = true
+capsule                = false
+shrinkratio            = 1
+boxperent              = 90
+sphereperent           = 80
+capsuleperent          = 69.400001526
+capsuleshrink          = 0.699999988
+obb                    = false
+joint                  = hinge
+localaxis              = 0 1 0
+localnormal            = 0 0 1
+drivespring            = 0
+drivedamping           = 0.300000012
+swing1limit            = 29.99936676
+swing1restitution      = 0
+swing1spring           = 0
+swing1damping          = 0
+swing2limit            = 29.99936676
+swing2restitution      = 0
+swing2spring           = 0
+swing2damping          = 0
+twistlowlimit          = -29.99936676
+twistlowrestitution    = 0
+twistlowspring         = 0
+twistlowdamping        = 0
+twisthighlimit         = 29.99936676
+twisthighrestitution   = 0
+twisthighspring        = 0
+twisthighdamping       = 0
+projection             = false
+projectiondistance     = 0.02
+projectionangle        = 4.999894619
+solvercount            = 16
+massdensity            = 1
+lineardamping          = 0
+angulardamping         = 0
+neighbordistance       = 4
+minverts               = 9
+minvolume              = 0.100000001
+cloth_metal            = false
+cloth_tesselate        = false
+cloth_tesselate_threshold = 0.100000001
+cloth_double_sided     = false
+cloth_pressure             = true
+cloth_static               = false
+cloth_disable_collision    = false
+cloth_gravity              = true
+cloth_bending              = false
+cloth_bending_ortho        = false
+cloth_damping              = false
+cloth_collision_twoway     = false
+cloth_triangle_collision   = false
+cloth_tearable             = false
+cloth_hardware             = false
+cloth_visualization        = true
+cloth_comdamping           = false
+cloth_attachment_twoway    = false
+cloth_attachment_tearable  = false
+cloth_thickness            = 0.01
+cloth_density              = 1
+cloth_bending_stiffness    = 1
+cloth_stretching_stiffness = 1
+cloth_damping_coefficient  = 0.5
+cloth_friction             = 0.5
+cloth_pressure_coefficient = 10
+cloth_tear_factor          = 1.5
+cloth_collision_response_coefficient = 0.200000003
+cloth_attachment_response_coefficient = 0.200000003
+cloth_solver_iterations     = 5
+cloth_external_acceleration = 0 0 0
+cloth_wakeup_counter        = 0.400000006
+cloth_sleep_linear_velocity = -1
+
+RuleEnd
+
+
+###################################################################
+#### BodyRules(*finger*) exported for debugging purposes.
+###################################################################
+
+RuleBegin "*finger*"
+
+ignore                 = false
+collapse               = true
+collisiononly          = false
+staticmesh             = false
+cloth                  = false
+softbody               = false
+compound               = true
+gravity                = true
+generate_constraints   = false
+decompositiondepth     = 1
+concavethreshold       = 1
+mergethreshold         = 10
+maxvertices            = 24
+skinwidth              = 0
+density                = false
+collide                = true
+breakable_constraint   = false
+disable_concavity      = false
+disable_merge          = false
+box                    = false
+sphere                 = false
+convex                 = true
+capsule                = false
+shrinkratio            = 1
+boxperent              = 90
+sphereperent           = 80
+capsuleperent          = 69.400001526
+capsuleshrink          = 0.699999988
+obb                    = false
+joint                  = hinge
+localaxis              = 0 1 0
+localnormal            = 0 0 1
+drivespring            = 0
+drivedamping           = 0.300000012
+swing1limit            = 29.99936676
+swing1restitution      = 0
+swing1spring           = 0
+swing1damping          = 0
+swing2limit            = 29.99936676
+swing2restitution      = 0
+swing2spring           = 0
+swing2damping          = 0
+twistlowlimit          = -29.99936676
+twistlowrestitution    = 0
+twistlowspring         = 0
+twistlowdamping        = 0
+twisthighlimit         = 29.99936676
+twisthighrestitution   = 0
+twisthighspring        = 0
+twisthighdamping       = 0
+projection             = false
+projectiondistance     = 0.02
+projectionangle        = 4.999894619
+solvercount            = 16
+massdensity            = 1
+lineardamping          = 0
+angulardamping         = 0
+neighbordistance       = 4
+minverts               = 9
+minvolume              = 0.100000001
+cloth_metal            = false
+cloth_tesselate        = false
+cloth_tesselate_threshold = 0.100000001
+cloth_double_sided     = false
+cloth_pressure             = true
+cloth_static               = false
+cloth_disable_collision    = false
+cloth_gravity              = true
+cloth_bending              = false
+cloth_bending_ortho        = false
+cloth_damping              = false
+cloth_collision_twoway     = false
+cloth_triangle_collision   = false
+cloth_tearable             = false
+cloth_hardware             = false
+cloth_visualization        = true
+cloth_comdamping           = false
+cloth_attachment_twoway    = false
+cloth_attachment_tearable  = false
+cloth_thickness            = 0.01
+cloth_density              = 1
+cloth_bending_stiffness    = 1
+cloth_stretching_stiffness = 1
+cloth_damping_coefficient  = 0.5
+cloth_friction             = 0.5
+cloth_pressure_coefficient = 10
+cloth_tear_factor          = 1.5
+cloth_collision_response_coefficient = 0.200000003
+cloth_attachment_response_coefficient = 0.200000003
+cloth_solver_iterations     = 5
+cloth_external_acceleration = 0 0 0
+cloth_wakeup_counter        = 0.400000006
+cloth_sleep_linear_velocity = -1
+
+RuleEnd
+
+
+###################################################################
+#### BodyRules(*hand*) exported for debugging purposes.
+###################################################################
+
+RuleBegin "*hand*"
+
+ignore                 = false
+collapse               = false
+collisiononly          = false
+staticmesh             = false
+cloth                  = false
+softbody               = false
+compound               = true
+gravity                = true
+generate_constraints   = false
+decompositiondepth     = 1
+concavethreshold       = 1
+mergethreshold         = 10
+maxvertices            = 24
+skinwidth              = 0
+density                = false
+collide                = true
+breakable_constraint   = false
+disable_concavity      = false
+disable_merge          = false
+box                    = false
+sphere                 = false
+convex                 = true
+capsule                = false
+shrinkratio            = 1
+boxperent              = 90
+sphereperent           = 80
+capsuleperent          = 69.400001526
+capsuleshrink          = 0.699999988
+obb                    = false
+joint                  = hinge
+localaxis              = 0 1 0
+localnormal            = 0 0 1
+drivespring            = 0
+drivedamping           = 0.300000012
+swing1limit            = 29.99936676
+swing1restitution      = 0
+swing1spring           = 0
+swing1damping          = 0
+swing2limit            = 29.99936676
+swing2restitution      = 0
+swing2spring           = 0
+swing2damping          = 0
+twistlowlimit          = -29.99936676
+twistlowrestitution    = 0
+twistlowspring         = 0
+twistlowdamping        = 0
+twisthighlimit         = 29.99936676
+twisthighrestitution   = 0
+twisthighspring        = 0
+twisthighdamping       = 0
+projection             = false
+projectiondistance     = 0.02
+projectionangle        = 4.999894619
+solvercount            = 16
+massdensity            = 1
+lineardamping          = 0
+angulardamping         = 0
+neighbordistance       = 4
+minverts               = 9
+minvolume              = 0.100000001
+cloth_metal            = false
+cloth_tesselate        = false
+cloth_tesselate_threshold = 0.100000001
+cloth_double_sided     = false
+cloth_pressure             = true
+cloth_static               = false
+cloth_disable_collision    = false
+cloth_gravity              = true
+cloth_bending              = false
+cloth_bending_ortho        = false
+cloth_damping              = false
+cloth_collision_twoway     = false
+cloth_triangle_collision   = false
+cloth_tearable             = false
+cloth_hardware             = false
+cloth_visualization        = true
+cloth_comdamping           = false
+cloth_attachment_twoway    = false
+cloth_attachment_tearable  = false
+cloth_thickness            = 0.01
+cloth_density              = 1
+cloth_bending_stiffness    = 1
+cloth_stretching_stiffness = 1
+cloth_damping_coefficient  = 0.5
+cloth_friction             = 0.5
+cloth_pressure_coefficient = 10
+cloth_tear_factor          = 1.5
+cloth_collision_response_coefficient = 0.200000003
+cloth_attachment_response_coefficient = 0.200000003
+cloth_solver_iterations     = 5
+cloth_external_acceleration = 0 0 0
+cloth_wakeup_counter        = 0.400000006
+cloth_sleep_linear_velocity = -1
+
+RuleEnd
+
+
+###################################################################
+#### BodyRules(*hand*) exported for debugging purposes.
+###################################################################
+
+RuleBegin "*hand*"
+
+ignore                 = false
+collapse               = false
+collisiononly          = false
+staticmesh             = false
+cloth                  = false
+softbody               = false
+compound               = true
+gravity                = true
+generate_constraints   = false
+decompositiondepth     = 1
+concavethreshold       = 1
+mergethreshold         = 10
+maxvertices            = 24
+skinwidth              = 0
+density                = false
+collide                = true
+breakable_constraint   = false
+disable_concavity      = false
+disable_merge          = false
+box                    = false
+sphere                 = false
+convex                 = true
+capsule                = false
+shrinkratio            = 1
+boxperent              = 90
+sphereperent           = 80
+capsuleperent          = 69.400001526
+capsuleshrink          = 0.699999988
+obb                    = false
+joint                  = hinge
+localaxis              = 0 1 0
+localnormal            = 0 0 1
+drivespring            = 0
+drivedamping           = 0.300000012
+swing1limit            = 29.99936676
+swing1restitution      = 0
+swing1spring           = 0
+swing1damping          = 0
+swing2limit            = 29.99936676
+swing2restitution      = 0
+swing2spring           = 0
+swing2damping          = 0
+twistlowlimit          = -29.99936676
+twistlowrestitution    = 0
+twistlowspring         = 0
+twistlowdamping        = 0
+twisthighlimit         = 29.99936676
+twisthighrestitution   = 0
+twisthighspring        = 0
+twisthighdamping       = 0
+projection             = false
+projectiondistance     = 0.02
+projectionangle        = 4.999894619
+solvercount            = 16
+massdensity            = 1
+lineardamping          = 0
+angulardamping         = 0
+neighbordistance       = 4
+minverts               = 9
+minvolume              = 0.100000001
+cloth_metal            = false
+cloth_tesselate        = false
+cloth_tesselate_threshold = 0.100000001
+cloth_double_sided     = false
+cloth_pressure             = true
+cloth_static               = false
+cloth_disable_collision    = false
+cloth_gravity              = true
+cloth_bending              = false
+cloth_bending_ortho        = false
+cloth_damping              = false
+cloth_collision_twoway     = false
+cloth_triangle_collision   = false
+cloth_tearable             = false
+cloth_hardware             = false
+cloth_visualization        = true
+cloth_comdamping           = false
+cloth_attachment_twoway    = false
+cloth_attachment_tearable  = false
+cloth_thickness            = 0.01
+cloth_density              = 1
+cloth_bending_stiffness    = 1
+cloth_stretching_stiffness = 1
+cloth_damping_coefficient  = 0.5
+cloth_friction             = 0.5
+cloth_pressure_coefficient = 10
+cloth_tear_factor          = 1.5
+cloth_collision_response_coefficient = 0.200000003
+cloth_attachment_response_coefficient = 0.200000003
+cloth_solver_iterations     = 5
+cloth_external_acceleration = 0 0 0
+cloth_wakeup_counter        = 0.400000006
+cloth_sleep_linear_velocity = -1
+
+RuleEnd
+
+
+###################################################################
+#### BodyRules(*foot*) exported for debugging purposes.
+###################################################################
+
+RuleBegin "*foot*"
+
+ignore                 = false
+collapse               = false
+collisiononly          = false
+staticmesh             = false
+cloth                  = false
+softbody               = false
+compound               = true
+gravity                = true
+generate_constraints   = false
+decompositiondepth     = 1
+concavethreshold       = 1
+mergethreshold         = 10
+maxvertices            = 24
+skinwidth              = 0
+density                = false
+collide                = true
+breakable_constraint   = false
+disable_concavity      = false
+disable_merge          = false
+box                    = false
+sphere                 = false
+convex                 = true
+capsule                = false
+shrinkratio            = 1
+boxperent              = 90
+sphereperent           = 80
+capsuleperent          = 69.400001526
+capsuleshrink          = 0.699999988
+obb                    = false
+joint                  = hinge
+localaxis              = 0 1 0
+localnormal            = 0 0 1
+drivespring            = 0
+drivedamping           = 0.300000012
+swing1limit            = 29.99936676
+swing1restitution      = 0
+swing1spring           = 0
+swing1damping          = 0
+swing2limit            = 29.99936676
+swing2restitution      = 0
+swing2spring           = 0
+swing2damping          = 0
+twistlowlimit          = -29.99936676
+twistlowrestitution    = 0
+twistlowspring         = 0
+twistlowdamping        = 0
+twisthighlimit         = 29.99936676
+twisthighrestitution   = 0
+twisthighspring        = 0
+twisthighdamping       = 0
+projection             = false
+projectiondistance     = 0.02
+projectionangle        = 4.999894619
+solvercount            = 16
+massdensity            = 1
+lineardamping          = 0
+angulardamping         = 0
+neighbordistance       = 4
+minverts               = 9
+minvolume              = 0.100000001
+cloth_metal            = false
+cloth_tesselate        = false
+cloth_tesselate_threshold = 0.100000001
+cloth_double_sided     = false
+cloth_pressure             = true
+cloth_static               = false
+cloth_disable_collision    = false
+cloth_gravity              = true
+cloth_bending              = false
+cloth_bending_ortho        = false
+cloth_damping              = false
+cloth_collision_twoway     = false
+cloth_triangle_collision   = false
+cloth_tearable             = false
+cloth_hardware             = false
+cloth_visualization        = true
+cloth_comdamping           = false
+cloth_attachment_twoway    = false
+cloth_attachment_tearable  = false
+cloth_thickness            = 0.01
+cloth_density              = 1
+cloth_bending_stiffness    = 1
+cloth_stretching_stiffness = 1
+cloth_damping_coefficient  = 0.5
+cloth_friction             = 0.5
+cloth_pressure_coefficient = 10
+cloth_tear_factor          = 1.5
+cloth_collision_response_coefficient = 0.200000003
+cloth_attachment_response_coefficient = 0.200000003
+cloth_solver_iterations     = 5
+cloth_external_acceleration = 0 0 0
+cloth_wakeup_counter        = 0.400000006
+cloth_sleep_linear_velocity = -1
+
+RuleEnd
+
+
+###################################################################
+#### BodyRules(*foot*) exported for debugging purposes.
+###################################################################
+
+RuleBegin "*foot*"
+
+ignore                 = false
+collapse               = false
+collisiononly          = false
+staticmesh             = false
+cloth                  = false
+softbody               = false
+compound               = true
+gravity                = true
+generate_constraints   = false
+decompositiondepth     = 1
+concavethreshold       = 1
+mergethreshold         = 10
+maxvertices            = 24
+skinwidth              = 0
+density                = false
+collide                = true
+breakable_constraint   = false
+disable_concavity      = false
+disable_merge          = false
+box                    = false
+sphere                 = false
+convex                 = true
+capsule                = false
+shrinkratio            = 1
+boxperent              = 90
+sphereperent           = 80
+capsuleperent          = 69.400001526
+capsuleshrink          = 0.699999988
+obb                    = false
+joint                  = hinge
+localaxis              = 0 1 0
+localnormal            = 0 0 1
+drivespring            = 0
+drivedamping           = 0.300000012
+swing1limit            = 29.99936676
+swing1restitution      = 0
+swing1spring           = 0
+swing1damping          = 0
+swing2limit            = 29.99936676
+swing2restitution      = 0
+swing2spring           = 0
+swing2damping          = 0
+twistlowlimit          = -29.99936676
+twistlowrestitution    = 0
+twistlowspring         = 0
+twistlowdamping        = 0
+twisthighlimit         = 29.99936676
+twisthighrestitution   = 0
+twisthighspring        = 0
+twisthighdamping       = 0
+projection             = false
+projectiondistance     = 0.02
+projectionangle        = 4.999894619
+solvercount            = 16
+massdensity            = 1
+lineardamping          = 0
+angulardamping         = 0
+neighbordistance       = 4
+minverts               = 9
+minvolume              = 0.100000001
+cloth_metal            = false
+cloth_tesselate        = false
+cloth_tesselate_threshold = 0.100000001
+cloth_double_sided     = false
+cloth_pressure             = true
+cloth_static               = false
+cloth_disable_collision    = false
+cloth_gravity              = true
+cloth_bending              = false
+cloth_bending_ortho        = false
+cloth_damping              = false
+cloth_collision_twoway     = false
+cloth_triangle_collision   = false
+cloth_tearable             = false
+cloth_hardware             = false
+cloth_visualization        = true
+cloth_comdamping           = false
+cloth_attachment_twoway    = false
+cloth_attachment_tearable  = false
+cloth_thickness            = 0.01
+cloth_density              = 1
+cloth_bending_stiffness    = 1
+cloth_stretching_stiffness = 1
+cloth_damping_coefficient  = 0.5
+cloth_friction             = 0.5
+cloth_pressure_coefficient = 10
+cloth_tear_factor          = 1.5
+cloth_collision_response_coefficient = 0.200000003
+cloth_attachment_response_coefficient = 0.200000003
+cloth_solver_iterations     = 5
+cloth_external_acceleration = 0 0 0
+cloth_wakeup_counter        = 0.400000006
+cloth_sleep_linear_velocity = -1
+
+RuleEnd
+
