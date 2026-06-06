@@ -1,0 +1,45 @@
+Menu System Initialized
+Body(deer_bound.obj) has 603 weighted vertices.
+Computing best fit ABB for deer_bound.obj
+Computing best fit HULL for deer_bound.obj
+Dynamics Creation complete: 'deer_bound.xml'
+===========================================================
+BoneCount:              1
+IgnoreCount:            0
+CollapseCount:          0
+BodyPairCount:          0
+BoxCount:               0
+SphereCount:            0
+CapsuleCount:           0
+ConvexCount:            1
+NullCount:              0
+CompoundCount:          0
+ClothCount:             0
+ClothVertices:          0
+ClothTrianges:          0
+ActorCount:             1
+ShapeCount:             1
+JointCount:             0
+===========================================================
+Body(deer_bound.obj) has 603 weighted vertices.
+Computing best fit ABB for deer_bound.obj
+Computing best fit HULL for deer_bound.obj
+Dynamics Creation complete: 'deer_bound.xml'
+===========================================================
+BoneCount:              1
+IgnoreCount:            0
+CollapseCount:          0
+BodyPairCount:          0
+BoxCount:               0
+SphereCount:            0
+CapsuleCount:           0
+ConvexCount:            1
+NullCount:              0
+CompoundCount:          0
+ClothCount:             0
+ClothVertices:          0
+ClothTrianges:          0
+ActorCount:             1
+ShapeCount:             1
+JointCount:             0
+===========================================================
